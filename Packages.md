@@ -149,6 +149,8 @@ To add a new package:
 ### save-pixels
 ### ndpack-image
 ### font-atlas
+### gl-gif
+![gl-gif](http://imgur.com/AiC0Sab.gif)
 
 ## Interoperability
 
