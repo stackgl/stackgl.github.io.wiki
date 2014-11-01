@@ -12,6 +12,11 @@ To add a new example:
 
 ![webgl-workshop](http://i.imgur.com/vBJ7d6o.jpg)
 
+An introduction to the WebGL API that runs in your browser. **webgl-workshop**
+is a [NodeSchool workshop](http://nodeschool.io/) originally created for
+[CampJS IV](http://campjs.com/). Everything is powered by node.js, browserify and
+a selection of stackgl packages under the hood.
+
 ## [shader-school](http://github.com/stackgl/shader-school)
 
 ![shader-school](http://imgur.com/hegi9dZ.png)
