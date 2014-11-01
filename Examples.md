@@ -27,6 +27,14 @@ originally created for [NodeConf 2014](http://nodeconf.com/). Everything is
 powered by browserify, glslify and modules from the stackgl ecosystem under
 the hood.
 
+## [gl-surface-plot](https://github.com/mikolalysenko/gl-surface-plot)
+
+![gl-surface-plot](http://i.imgur.com/z4xjpgu.jpg)
+
+## [bunny-walkthrough](https://github.com/stackgl/bunny-walkthrough)
+
+![bunny-walkthrough](http://i.imgur.com/OefbPjB.jpg)
+
 ## [glsl.io](http://glsl.io/)
 
 ![glsl.io](http://imgur.com/56SPiLL.png)
