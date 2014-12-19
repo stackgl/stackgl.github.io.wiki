@@ -56,6 +56,7 @@ To add a new package:
 ![game-shell-orbit-camera](http://imgur.com/BPkl0Yh.png)
 ### canvas-orbit-camera
 ![canvas-orbit-camera](http://imgur.com/BPkl0Yh.png)
+### game-shell-fps-cam
 
 ## Initialization
 
