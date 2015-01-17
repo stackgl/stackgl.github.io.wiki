@@ -63,7 +63,7 @@ the hood.
 
 ![moire-1](http://imgur.com/9tbJfnF.png)
 
-## [campjs.com](http://campjs.com/)
+## [campjs '14](http://hughsk.io/campjs)
 
 ![campjs](http://imgur.com/d47Vesp.png)
 
