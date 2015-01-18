@@ -8,6 +8,7 @@ To add a new example:
 * To mark an example as *featured*, simply make its header italic (`*[like](this)*`).
   There should only be only featured example at any one time.
 
+
 ## *[webgl-workshop](http://github.com/stackgl/webgl-workshop)*
 
 ![webgl-workshop](http://i.imgur.com/vBJ7d6o.jpg)
