@@ -11,7 +11,7 @@ To add a new example:
 
 ## *[glslb.in](http://glslb.in/)*
 
-![glslb.in](http://i.imgur.com/H8kxaOV.jpg)
+![glslb.in](http://i.imgur.com/FBidEMu.jpg)
 
 ## *[webgl-workshop](http://github.com/stackgl/webgl-workshop)*
 
