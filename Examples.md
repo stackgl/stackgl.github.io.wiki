@@ -48,7 +48,7 @@ the hood.
 
 ![run.south.im](http://imgur.com/kZjW5QD.png)
 
-## [nodesource.com](http://nodesource.com/)
+## [nodesource.com](http://nodesource.com/company)
 
 ![nodesource.com](http://imgur.com/tCKuJfx.png)
 
