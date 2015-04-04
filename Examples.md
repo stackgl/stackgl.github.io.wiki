@@ -9,6 +9,10 @@ To add a new example:
   There should only be only featured example at any one time.
 
 
+## *[glslb.in](http://glslb.in/)*
+
+![glslb.in](http://i.imgur.com/H8kxaOV.jpg)
+
 ## *[webgl-workshop](http://github.com/stackgl/webgl-workshop)*
 
 ![webgl-workshop](http://i.imgur.com/vBJ7d6o.jpg)
@@ -39,10 +43,6 @@ the hood.
 ## [glsl.io](http://glsl.io/)
 
 ![glsl.io](http://imgur.com/56SPiLL.png)
-
-## [kami](https://github.com/mattdesl/kami)
-
-![kami](http://imgur.com/j5W3Tuw.png)
 
 ## [run.south.im](http://run.south.im/)
 
