@@ -40,6 +40,10 @@ the hood.
 
 ![understanding npm](http://i.imgur.com/P1wWlDx.jpg)
 
+## [rust](http://mattdesl.github.io/rust/)
+
+![rust](http://i.imgur.com/0kNWm2g.png)
+
 ## [bunny-walkthrough](https://github.com/stackgl/bunny-walkthrough)
 
 ![bunny-walkthrough](http://i.imgur.com/OefbPjB.jpg)
