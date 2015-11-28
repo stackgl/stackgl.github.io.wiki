@@ -32,13 +32,17 @@ originally created for [NodeConf 2014](http://nodeconf.com/). Everything is
 powered by browserify, glslify and modules from the stackgl ecosystem under
 the hood.
 
-## [gl-surface-plot](https://github.com/mikolalysenko/gl-surface-plot)
+## [plotly](https://plot.ly/javascript/open-source-announcement/)
 
-![gl-surface-plot](http://i.imgur.com/z4xjpgu.jpg)
+![plotly](http://i.imgur.com/BnD72G0.png)
 
 ## [bunny-walkthrough](https://github.com/stackgl/bunny-walkthrough)
 
 ![bunny-walkthrough](http://i.imgur.com/OefbPjB.jpg)
+
+## [glsl-lighting-walkthrough](https://github.com/stackgl/glsl-lighting-walkthrough)
+
+![glsl-lighting-walkthrough](http://i.imgur.com/Ohqd9Ip.png)
 
 ## [glsl.io](http://glsl.io/)
 
@@ -51,6 +55,10 @@ the hood.
 ## [nodesource.com](http://nodesource.com/company)
 
 ![nodesource.com](http://imgur.com/tCKuJfx.png)
+
+## [understanding npm](http://unpm.nodesource.com/)
+
+![understanding npm](http://i.imgur.com/P1wWlDx.jpg)
 
 ## [voxel-mipmap-demo](https://github.com/mikolalysenko/voxel-mipmap-demo/)
 
