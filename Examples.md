@@ -36,6 +36,10 @@ the hood.
 
 ![plotly](http://i.imgur.com/BnD72G0.png)
 
+## [understanding npm](http://unpm.nodesource.com/)
+
+![understanding npm](http://i.imgur.com/P1wWlDx.jpg)
+
 ## [bunny-walkthrough](https://github.com/stackgl/bunny-walkthrough)
 
 ![bunny-walkthrough](http://i.imgur.com/OefbPjB.jpg)
@@ -55,10 +59,6 @@ the hood.
 ## [nodesource.com](http://nodesource.com/company)
 
 ![nodesource.com](http://imgur.com/tCKuJfx.png)
-
-## [understanding npm](http://unpm.nodesource.com/)
-
-![understanding npm](http://i.imgur.com/P1wWlDx.jpg)
 
 ## [voxel-mipmap-demo](https://github.com/mikolalysenko/voxel-mipmap-demo/)
 
