@@ -56,9 +56,9 @@ the hood.
 
 ![voxel-fall](http://i.imgur.com/cnSkHJL.jpg)
 
-## [glsl.io](http://glsl.io/)
+## [gl-transitions](https://gl-transitions.com)
 
-![glsl.io](http://imgur.com/56SPiLL.png)
+![gl-transitions](http://imgur.com/56SPiLL.png)
 
 ## [run.south.im](http://run.south.im/)
 
